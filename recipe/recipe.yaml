@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.33.0
+  version: "0.33.1"
 
 package:
   name: pyhanko-certvalidator
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pyhanko-certvalidator/pyhanko_certvalidator-${{ version }}.tar.gz
-  sha256: a4c3309f99c77cdcad24532f75340bd8cc8b108aa8992b8102d44f250ebd449c
+  sha256: b393848acd48e4727b4a8cd3fdc168afcea169b5d3b13781947034de0fac848e
 
 build:
   number: 0
